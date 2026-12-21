@@ -1,0 +1,69 @@
+# Ravi Kumar — Portfolio & Multimedia Content Creation
+
+> Multimedia Content Creator, AI-Assisted Music & Video Producer, and Software & AI Engineer based in Delhi, India.
+
+- Canonical URL: https://ravikumaryadav071.github.io/portfolio/
+- Resume PDF: https://ravikumaryadav071.github.io/portfolio/assets/aistudio/Ravi_Resume_CC_c31a3427.pdf
+- Email: ravikumaryadav071@gmail.com
+- LinkedIn: http://www.linkedin.com/in/ravi-kumar-853475b2
+- Location: Khanpur, Delhi, India
+
+## Personal Statement
+
+Creating spiritual content and learning artificial intelligence, mathematical modelling, software engineering, and scientific computing by the grace of His Holiness Shri Ashutosh Maharaj Ji.
+
+## Multimedia & Content Creation (20 Published Works)
+
+### 1. Vaidik Nari Series (6 Instagram Reels — @djjssantulan)
+Edited scripts into short formats, generated voiceovers, managed audio editing in Audacity, and composed/generated background music via Suno AI.
+- Reel 1: https://www.instagram.com/djjssantulan/reel/DbqjDlsJfHd/
+- Reel 2: https://www.instagram.com/djjssantulan/reel/DaQH5FopnQo/
+- Reel 3: https://www.instagram.com/djjssantulan/reel/DZrv8B_JNjk/
+- Reel 4: https://www.instagram.com/djjssantulan/reel/DY1QbrNp2NY/
+- Reel 5: https://www.instagram.com/djjssantulan/reel/DYRN180JPWB/
+- Reel 6: https://www.instagram.com/djjssantulan/reel/DXtGF-EiXgF/
+
+### 2. Music Composition & Song Generation (3 YouTube Tracks)
+Written, composed, and generated original AI-assisted music and vocals:
+- Track 1 (Bhole Ka Nasha | Om Namah Shivay — Written, composed, and generated): https://youtu.be/MvQ0nSsJ7Cc?si=6CvJRAft7s-M2vmr
+- Track 2 (Guru Bin Kon Lagave Par — Written, composed, and generated): https://youtu.be/qnh868W1DLg?si=AIuGWCZNL-YglvLd
+- Track 3 (Kyun Na Sooraj Bane Tu Aye Tare — Composed and generated from provided lyrics): https://youtu.be/mqgCLGZGQEg?si=B_9dJsd_seLU3Jc3
+
+### 3. Event Promos & Video Production (2 Reels)
+- Event Promo Reel (Drama generated using Google Veo, edited in Clipchamp): https://www.instagram.com/djjssantulan/reel/DUJD7t2CUXw/
+- Theme Reel (Generated theme song with iterative feedback): https://www.instagram.com/djjsworld/reel/DZZ98stS03z/
+
+### 4. Animated Greetings & Multimedia Wishes (9 Instagram Reels — @djjsworld)
+- Wish 1 (Concept, writing, design, animation, editing, and music composition): https://www.instagram.com/djjsworld/reel/DQSzqNbkjJa/
+- Wish 2 (Animation, video editing, and original music): https://www.instagram.com/djjsworld/reel/DZqeGj6yJwH/
+- Wish 3 (Animation, video editing, and original music): https://www.instagram.com/djjsworld/reel/DcCZCGuhDdy/
+- Wish 4 (Animation, video editing, and original music): https://www.instagram.com/djjsworld/reel/Da1JIiJS_dn/
+- Wish 5 (Video animation and editing): https://www.instagram.com/djjsworld/reel/DbWoF2XOZic/
+- Wish 6 (Video animation and editing): https://www.instagram.com/djjsworld/reel/DWUwyxCyeNY/
+- Wish 7 (Visual design, animation, and video editing): https://www.instagram.com/djjsworld/reel/DYvsbAZSGwZ/
+- Wish 8 (Visual design, animation, and video editing): https://www.instagram.com/djjsworld/reel/DXxcvJBSyI2/
+- Wish 9 (Visual design, animation, and video editing): https://www.instagram.com/djjsworld/reel/DWCvFOmEh3d/
+
+## Key Engineering & AI Projects
+
+- **Management and planning — an ERP application** (June 2024 – Present, Independent Project): Flutter (Riverpod, TFLite, Google ML Kit, camera) & Django REST Framework (DRF) tech stack with Deep Learning features.
+- **Dynamic evolution patterns in spatiotemporal networks** (August 2022 – April 2023, Independent Project): Deep learning generative algorithm modeling dynamic network interactions using Graph Neural Networks (GNNs).
+- **Agent Modeling in Multi-Agent System** (December 2019 – February 2020, University Research Seminar): Comparative study of planning algorithms for multi-agent systems.
+
+## Skills
+
+- **Creative & Media Tools**: Audacity, Suno AI, ElevenLabs, Canva, Google Veo/Omni, Grok Imagine, Kling AI, Clipchamp, Shotcut
+- **Languages & Frameworks**: Python, Dart, DRF, Flutter, Laravel, PHP, JavaScript, PostgreSQL, MySQL
+- **Concepts & Version Control**: DBMS, Deep Learning, Data Structures & Algorithms, Git, Bitbucket
+
+## Work Experience
+
+- **Outlier AI** (Remote) — RLHF (October 2024 – Present): Mathematics expert for reasoning model training through RLHF.
+- **BigFoot Retail Solutions Pvt. Ltd.** (Delhi) — Software Engineer (August 2017 – September 2019): Development of REST APIs, jobs, chatbot extensions and web services.
+- **Cureinstant Technology Pvt. Ltd.** (Delhi) — PHP Developer (October 2016 – May 2017): Development of user role management, appointment management system, push services and notifications.
+
+## Education & Certifications
+
+- **Technical University of Ilmenau, Germany** — M.Res. in Computer and Systems Engineering (2019 – 2020), Average grade 1.43 (Partially Complete)
+- **GGSIPU, Delhi** — B.Tech. in ECE (2011 – 2015), First Class Division (CPI 73.62/100)
+- **Online Certifications**: Deep Learning Specialisation, Flutter & Dart - Complete Guide, Intro to Graph Theory, Math for Machine Learning
