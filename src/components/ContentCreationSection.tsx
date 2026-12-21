@@ -133,12 +133,73 @@ export function ContentCreationSection({ onSelectCreation }: ContentCreationSect
                     </p>
                   </div>
                   <p className="text-xs text-[#6B7280] whitespace-nowrap shrink-0">
-                    6 Instagram Reels · @djjssantulan
+                    7 Instagram Reels · @djjssantulan
                   </p>
                 </div>
 
-                <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-                  {vaidikReels.map((item) => (
+                {/* Highlighted Seventh Reel */}
+                {(() => {
+                  const featuredReel = vaidikReels.find((r) => r.indexNumber === '07');
+                  if (!featuredReel) return null;
+                  return (
+                    <article className="group mt-8 grid grid-cols-1 overflow-hidden rounded-2xl border border-[#1D4ED8]/35 bg-white md:grid-cols-12">
+                      <a
+                        href={featuredReel.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block md:col-span-4 lg:col-span-3"
+                        aria-label={`Watch ${featuredReel.title} on Instagram`}
+                      >
+                        <MediaArtwork item={featuredReel} compact />
+                      </a>
+                      <div className="flex flex-col justify-between p-6 sm:p-8 md:col-span-8 lg:col-span-9">
+                        <div>
+                          <div className="flex flex-wrap items-center gap-2 text-xs text-[#1D4ED8] font-medium">
+                            <span>Highlighted Reel</span>
+                            <span aria-hidden="true" className="text-[#CBD5E1]">·</span>
+                            <span>{featuredReel.channel}</span>
+                            <span aria-hidden="true" className="text-[#CBD5E1]">·</span>
+                            <span className="font-mono tabular-nums">REEL 07</span>
+                          </div>
+                          <h4 className="mt-2 font-display text-xl font-bold tracking-tight text-[#111827] sm:text-2xl">
+                            {featuredReel.shortLabel} — {featuredReel.captionTitle}
+                          </h4>
+                          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4B5563]">
+                            {featuredReel.description}
+                          </p>
+                          <p className="mt-4 text-xs text-[#6B7280]">
+                            {featuredReel.tools.join(' · ')}
+                          </p>
+                        </div>
+
+                        <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[#F2F4F7] pt-4 text-xs">
+                          <a
+                            href={featuredReel.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 rounded-lg bg-[#1D4ED8] px-4 py-2 font-semibold text-white transition-colors hover:bg-[#1E40AF] whitespace-nowrap"
+                          >
+                            <span>Watch Featured Reel</span>
+                            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                          </a>
+                          <button
+                            type="button"
+                            onClick={() => onSelectCreation(featuredReel)}
+                            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E4E7EC] px-4 py-2 font-semibold text-[#111827] transition-colors hover:border-[#111827] whitespace-nowrap"
+                          >
+                            <Info className="h-3.5 w-3.5" aria-hidden="true" />
+                            <span>Inspect Details</span>
+                          </button>
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })()}
+
+                <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+                  {vaidikReels
+                    .filter((item) => item.indexNumber !== '07')
+                    .map((item) => (
                     <article
                       key={item.id}
                       className="group flex flex-col overflow-hidden rounded-2xl border border-[#E4E7EC] bg-white transition-transform duration-200 hover:-translate-y-0.5 hover:border-[#1D4ED8]/50"
@@ -367,11 +428,11 @@ export function ContentCreationSection({ onSelectCreation }: ContentCreationSect
                       04. Animated Greetings &amp; Multimedia Wishes
                     </h3>
                     <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#4B5563]">
-                      Nine published greeting reels spanning concept development, visual design, motion animation, editing, and original music composition. Click any thumbnail to watch on Instagram.
+                      Eleven published greeting reels spanning concept development, visual design, motion animation, editing, and original music composition. Click any thumbnail to watch on Instagram.
                     </p>
                   </div>
                   <p className="text-xs text-[#6B7280] whitespace-nowrap shrink-0">
-                    9 Instagram Reels · @djjsworld
+                    11 Instagram Reels · @djjsworld
                   </p>
                 </div>
 
@@ -422,8 +483,8 @@ export function ContentCreationSection({ onSelectCreation }: ContentCreationSect
                     </article>
                   )}
 
-                  {/* Wishes 2–9 Thumbnail Grid */}
-                  <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:col-span-8">
+                  {/* Wishes 2–11 Thumbnail Grid */}
+                  <div className="grid grid-cols-2 gap-4 sm:grid-cols-5 lg:col-span-8">
                     {wishes.slice(1).map((item) => (
                       <article
                         key={item.id}

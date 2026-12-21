@@ -74,7 +74,7 @@ export interface WorkflowStage {
 const withBase = (path: string) =>
   `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 
-export const RESUME_URL = withBase('assets/aistudio/Ravi_Resume_CC_c31a3427.pdf');
+export const RESUME_URL = withBase('assets/aistudio/Ravi_Resume_CC__1__bb1efd74.pdf');
 
 export const PROFILE = {
   name: 'Ravi Kumar',
@@ -313,6 +313,33 @@ export const CREATION_ITEMS: CreationItem[] = [
     aspectHint: 'vertical',
     indexNumber: '06',
     visualTone: 'graphite',
+  },
+  {
+    id: 'vaidik-nari-7',
+    title: 'Vaidik Nari Series — Reel 7',
+    shortLabel: 'Reel 7',
+    captionTitle: 'Queen Velu Nachiyar — Pioneer of India’s Freedom Struggle',
+    category: 'vaidik-nari',
+    categoryLabel: 'Vaidik Nari Series',
+    platform: 'instagram',
+    channel: '@djjssantulan',
+    url: 'https://www.instagram.com/reel/De02A-mJxXr/',
+    thumbnailUrl: withBase('assets/thumbnails/vaidik-nari-7.jpg'),
+    role: 'Script editing for short format, visual generation, text animation, video editing, AI voiceover, background music composition via Suno AI and audio editing in Audacity',
+    description:
+      'Script editing for short format, visual generation, text animation, video editing, AI voiceover, background music composition via Suno AI and audio editing in Audacity.',
+    tools: [
+      'Script Editing',
+      'Visual Generation',
+      'Text Animation',
+      'Video Editing',
+      'AI Voiceover',
+      'Suno AI',
+      'Audacity',
+    ],
+    aspectHint: 'vertical',
+    indexNumber: '07',
+    visualTone: 'cobalt',
   },
 
   // Music Composition & Song Generation (3 YouTube Tracks)
@@ -578,6 +605,42 @@ export const CREATION_ITEMS: CreationItem[] = [
     aspectHint: 'square',
     indexNumber: '09',
     visualTone: 'slate',
+  },
+  {
+    id: 'wish-10',
+    title: 'Animated Greeting — Wish 10',
+    shortLabel: 'Wish 10',
+    captionTitle: 'Shri Ram — Epitome of Righteousness (Diwali Special)',
+    category: 'wishes',
+    categoryLabel: 'Animated Greetings & Multimedia Wishes',
+    platform: 'instagram',
+    channel: '@djjsworld',
+    url: 'https://www.instagram.com/reel/DfdQmgJSVoG/',
+    thumbnailUrl: withBase('assets/thumbnails/wish-10.jpg'),
+    role: 'Visual animation and background music',
+    description: 'Animated multimedia wish combining visual animation and background music.',
+    tools: ['Visual Animation', 'Background Music'],
+    aspectHint: 'square',
+    indexNumber: '10',
+    visualTone: 'cobalt',
+  },
+  {
+    id: 'wish-11',
+    title: 'Animated Greeting — Wish 11',
+    shortLabel: 'Wish 11',
+    captionTitle: 'Timeless Teachings of Shrimad Bhagwat Gita',
+    category: 'wishes',
+    categoryLabel: 'Animated Greetings & Multimedia Wishes',
+    platform: 'instagram',
+    channel: '@djjsworld',
+    url: 'https://www.instagram.com/reel/DhJZ7wlSw2a/',
+    thumbnailUrl: withBase('assets/thumbnails/wish-11.jpg'),
+    role: 'Visual animation and background music',
+    description: 'Animated multimedia wish combining visual animation and background music.',
+    tools: ['Visual Animation', 'Background Music'],
+    aspectHint: 'square',
+    indexNumber: '11',
+    visualTone: 'indigo',
   },
 ];
 

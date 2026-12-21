@@ -3,7 +3,7 @@
 > Multimedia Content Creator, AI-Assisted Music & Video Producer, and Software & AI Engineer based in Delhi, India.
 
 - Canonical URL: https://ravikumaryadav071.github.io/portfolio/
-- Resume PDF: https://ravikumaryadav071.github.io/portfolio/assets/aistudio/Ravi_Resume_CC_c31a3427.pdf
+- Resume PDF: https://ravikumaryadav071.github.io/portfolio/assets/aistudio/Ravi_Resume_CC__1__bb1efd74.pdf
 - Email: ravikumaryadav071@gmail.com
 - LinkedIn: http://www.linkedin.com/in/ravi-kumar-853475b2
 - Location: Khanpur, Delhi, India
@@ -12,16 +12,17 @@
 
 Creating spiritual content and learning artificial intelligence, mathematical modelling, software engineering, and scientific computing by the grace of His Holiness Shri Ashutosh Maharaj Ji.
 
-## Multimedia & Content Creation (20 Published Works)
+## Multimedia & Content Creation (23 Published Works)
 
-### 1. Vaidik Nari Series (6 Instagram Reels — @djjssantulan)
-Edited scripts into short formats, generated voiceovers, managed audio editing in Audacity, and composed/generated background music via Suno AI.
-- Reel 1: https://www.instagram.com/djjssantulan/reel/DbqjDlsJfHd/
-- Reel 2: https://www.instagram.com/djjssantulan/reel/DaQH5FopnQo/
-- Reel 3: https://www.instagram.com/djjssantulan/reel/DZrv8B_JNjk/
-- Reel 4: https://www.instagram.com/djjssantulan/reel/DY1QbrNp2NY/
-- Reel 5: https://www.instagram.com/djjssantulan/reel/DYRN180JPWB/
-- Reel 6: https://www.instagram.com/djjssantulan/reel/DXtGF-EiXgF/
+### 1. Vaidik Nari Series (7 Instagram Reels — @djjssantulan)
+- **Highlighted — Reel 7** (Script editing for short format, visual generation, text animation, video editing, AI voiceover, background music composition via Suno AI and audio editing in Audacity): https://www.instagram.com/reel/De02A-mJxXr/
+- Reels 1–6 (Edited scripts into short formats, generated voiceovers, managed audio editing in Audacity, and composed/generated background music via Suno AI):
+  - Reel 1: https://www.instagram.com/djjssantulan/reel/DbqjDlsJfHd/
+  - Reel 2: https://www.instagram.com/djjssantulan/reel/DaQH5FopnQo/
+  - Reel 3: https://www.instagram.com/djjssantulan/reel/DZrv8B_JNjk/
+  - Reel 4: https://www.instagram.com/djjssantulan/reel/DY1QbrNp2NY/
+  - Reel 5: https://www.instagram.com/djjssantulan/reel/DYRN180JPWB/
+  - Reel 6: https://www.instagram.com/djjssantulan/reel/DXtGF-EiXgF/
 
 ### 2. Music Composition & Song Generation (3 YouTube Tracks)
 Written, composed, and generated original AI-assisted music and vocals:
@@ -33,7 +34,7 @@ Written, composed, and generated original AI-assisted music and vocals:
 - Event Promo Reel (Drama generated using Google Veo, edited in Clipchamp): https://www.instagram.com/djjssantulan/reel/DUJD7t2CUXw/
 - Theme Reel (Generated theme song with iterative feedback): https://www.instagram.com/djjsworld/reel/DZZ98stS03z/
 
-### 4. Animated Greetings & Multimedia Wishes (9 Instagram Reels — @djjsworld)
+### 4. Animated Greetings & Multimedia Wishes (11 Instagram Reels — @djjsworld)
 - Wish 1 (Concept, writing, design, animation, editing, and music composition): https://www.instagram.com/djjsworld/reel/DQSzqNbkjJa/
 - Wish 2 (Animation, video editing, and original music): https://www.instagram.com/djjsworld/reel/DZqeGj6yJwH/
 - Wish 3 (Animation, video editing, and original music): https://www.instagram.com/djjsworld/reel/DcCZCGuhDdy/
@@ -43,6 +44,8 @@ Written, composed, and generated original AI-assisted music and vocals:
 - Wish 7 (Visual design, animation, and video editing): https://www.instagram.com/djjsworld/reel/DYvsbAZSGwZ/
 - Wish 8 (Visual design, animation, and video editing): https://www.instagram.com/djjsworld/reel/DXxcvJBSyI2/
 - Wish 9 (Visual design, animation, and video editing): https://www.instagram.com/djjsworld/reel/DWCvFOmEh3d/
+- Wish 10 (Visual animation and background music): https://www.instagram.com/reel/DfdQmgJSVoG/
+- Wish 11 (Visual animation and background music): https://www.instagram.com/reel/DhJZ7wlSw2a/
 
 ## Key Engineering & AI Projects
 
