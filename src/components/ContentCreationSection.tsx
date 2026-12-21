@@ -137,9 +137,9 @@ export function ContentCreationSection({ onSelectCreation }: ContentCreationSect
                   </p>
                 </div>
 
-                {/* Highlighted Seventh Reel */}
+                {/* Highlighted First Reel */}
                 {(() => {
-                  const featuredReel = vaidikReels.find((r) => r.indexNumber === '07');
+                  const featuredReel = vaidikReels.find((r) => r.indexNumber === '01');
                   if (!featuredReel) return null;
                   return (
                     <article className="group mt-8 grid grid-cols-1 overflow-hidden rounded-2xl border border-[#1D4ED8]/35 bg-white md:grid-cols-12">
@@ -159,7 +159,7 @@ export function ContentCreationSection({ onSelectCreation }: ContentCreationSect
                             <span aria-hidden="true" className="text-[#CBD5E1]">·</span>
                             <span>{featuredReel.channel}</span>
                             <span aria-hidden="true" className="text-[#CBD5E1]">·</span>
-                            <span className="font-mono tabular-nums">REEL 07</span>
+                            <span className="font-mono tabular-nums">REEL 01</span>
                           </div>
                           <h4 className="mt-2 font-display text-xl font-bold tracking-tight text-[#111827] sm:text-2xl">
                             {featuredReel.shortLabel} — {featuredReel.captionTitle}
@@ -198,7 +198,7 @@ export function ContentCreationSection({ onSelectCreation }: ContentCreationSect
 
                 <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
                   {vaidikReels
-                    .filter((item) => item.indexNumber !== '07')
+                    .filter((item) => item.indexNumber !== '01')
                     .map((item) => (
                     <article
                       key={item.id}
@@ -436,107 +436,116 @@ export function ContentCreationSection({ onSelectCreation }: ContentCreationSect
                   </p>
                 </div>
 
-                {/* Featured Full-Cycle Wish 1 + 8 Wishes Grid */}
-                <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12">
-                  {wishes[0] && (
-                    <article className="group flex flex-col overflow-hidden rounded-2xl border border-[#E4E7EC] bg-white lg:col-span-4 transition-transform duration-200 hover:-translate-y-0.5 hover:border-[#1D4ED8]/50">
+                {/* Featured Full-Cycle Wish 1 */}
+                {wishes[0] && (
+                  <article className="group mt-8 grid grid-cols-1 overflow-hidden rounded-2xl border border-[#E4E7EC] bg-white md:grid-cols-12 transition-transform duration-200 hover:-translate-y-0.5 hover:border-[#1D4ED8]/50">
+                    <a
+                      href={wishes[0].url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block md:col-span-4 lg:col-span-3"
+                      aria-label={`Watch ${wishes[0].title} on Instagram`}
+                    >
+                      <MediaArtwork item={wishes[0]} aspectClass="aspect-[4/5]" />
+                    </a>
+                    <div className="flex flex-col justify-between p-6 sm:p-8 md:col-span-8 lg:col-span-9">
+                      <div>
+                        <p className="text-xs font-medium text-[#1D4ED8]">
+                          Full End-to-End Production · @djjsworld
+                        </p>
+                        <h4 className="mt-2 font-display text-xl font-bold tracking-tight text-[#111827] sm:text-2xl">
+                          {wishes[0].shortLabel} — {wishes[0].captionTitle}
+                        </h4>
+                        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4B5563]">
+                          {wishes[0].description}
+                        </p>
+                        <p className="mt-4 text-xs text-[#6B7280]">
+                          {wishes[0].tools.join(' · ')}
+                        </p>
+                      </div>
+                      <div className="mt-6 flex items-center justify-between border-t border-[#F2F4F7] pt-4 text-xs">
+                        <button
+                          type="button"
+                          onClick={() => onSelectCreation(wishes[0])}
+                          className="font-semibold text-[#111827] hover:text-[#1D4ED8] transition-colors"
+                        >
+                          Details
+                        </button>
+                        <a
+                          href={wishes[0].url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 font-semibold text-[#1D4ED8] hover:underline"
+                        >
+                          <span>Watch Reel</span>
+                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                )}
+
+                {/* Wishes 2–11 in a 2x5 Grid (2 columns, 5 rows) */}
+                <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+                  {wishes.slice(1).map((item) => (
+                    <article
+                      key={item.id}
+                      className="group flex overflow-hidden rounded-2xl border border-[#E4E7EC] bg-white transition-transform duration-200 hover:-translate-y-0.5 hover:border-[#1D4ED8]/50"
+                    >
                       <a
-                        href={wishes[0].url}
+                        href={item.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="block w-full"
-                        aria-label={`Watch ${wishes[0].title} on Instagram`}
+                        className="block w-32 shrink-0 sm:w-40"
+                        aria-label={`Watch ${item.title} on Instagram`}
                       >
-                        <MediaArtwork item={wishes[0]} aspectClass="aspect-[4/5]" />
+                        <MediaArtwork item={item} aspectClass="h-full min-h-[150px] aspect-[4/5]" />
                       </a>
-                      <div className="flex flex-1 flex-col justify-between p-5">
+                      <div className="flex flex-1 flex-col justify-between p-4 sm:p-5">
                         <div>
-                          <p className="text-xs font-medium text-[#1D4ED8]">
-                            Full End-to-End Production · @djjsworld
-                          </p>
-                          <h4 className="mt-1.5 font-display text-xl font-semibold text-[#111827]">
-                            {wishes[0].shortLabel} — {wishes[0].captionTitle}
-                          </h4>
-                          <p className="mt-2 text-sm leading-relaxed text-[#4B5563]">
-                            {wishes[0].description}
-                          </p>
-                        </div>
-                        <div className="mt-5 flex items-center justify-between border-t border-[#F2F4F7] pt-3.5 text-xs">
-                          <button
-                            type="button"
-                            onClick={() => onSelectCreation(wishes[0])}
-                            className="font-semibold text-[#111827] hover:text-[#1D4ED8] transition-colors"
-                          >
-                            Details
-                          </button>
+                          <div className="flex items-center gap-2 text-[11px] text-[#6B7280]">
+                            <span className="font-mono tabular-nums text-[#1D4ED8]">
+                              WISH {item.indexNumber}
+                            </span>
+                            <span aria-hidden="true">·</span>
+                            <span>{item.channel}</span>
+                          </div>
                           <a
-                            href={wishes[0].url}
+                            href={item.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 font-semibold text-[#1D4ED8] hover:underline"
+                            className="mt-1 block font-display text-base font-semibold leading-snug text-[#111827] hover:text-[#1D4ED8] transition-colors"
+                          >
+                            {item.shortLabel}
+                            {item.captionTitle ? ` — ${item.captionTitle}` : ''}
+                          </a>
+                          <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#4B5563]">
+                            {item.role}
+                          </p>
+                        </div>
+                        <div className="mt-4 flex items-center justify-between gap-2 border-t border-[#F2F4F7] pt-3 text-xs">
+                          <a
+                            href={item.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 font-medium text-[#1D4ED8] hover:underline"
                           >
                             <span>Watch Reel</span>
-                            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                            <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
                           </a>
+                          <button
+                            type="button"
+                            onClick={() => onSelectCreation(item)}
+                            className="inline-flex items-center gap-1 text-[11px] font-medium text-[#6B7280] hover:text-[#111827]"
+                            aria-label={`Details for ${item.title}`}
+                          >
+                            <Info className="h-3 w-3" aria-hidden="true" />
+                            <span>Info</span>
+                          </button>
                         </div>
                       </div>
                     </article>
-                  )}
-
-                  {/* Wishes 2–11 Thumbnail Grid */}
-                  <div className="grid grid-cols-2 gap-4 sm:grid-cols-5 lg:col-span-8">
-                    {wishes.slice(1).map((item) => (
-                      <article
-                        key={item.id}
-                        className="group flex flex-col overflow-hidden rounded-2xl border border-[#E4E7EC] bg-white transition-transform duration-200 hover:-translate-y-0.5 hover:border-[#1D4ED8]/50"
-                      >
-                        <a
-                          href={item.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="block w-full"
-                          aria-label={`Watch ${item.title} on Instagram`}
-                        >
-                          <MediaArtwork item={item} aspectClass="aspect-[4/5]" />
-                        </a>
-                        <div className="flex flex-1 flex-col justify-between p-3.5">
-                          <div>
-                            <a
-                              href={item.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="font-display text-sm font-semibold text-[#111827] hover:text-[#1D4ED8] transition-colors"
-                            >
-                              {item.shortLabel}
-                            </a>
-                            <p className="mt-0.5 line-clamp-2 text-[11px] leading-snug text-[#6B7280]">
-                              {item.role}
-                            </p>
-                          </div>
-                          <div className="mt-3 flex items-center justify-between gap-2 border-t border-[#F2F4F7] pt-2.5 text-xs">
-                            <a
-                              href={item.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 font-medium text-[#1D4ED8] hover:underline"
-                            >
-                              <span>Watch</span>
-                              <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
-                            </a>
-                            <button
-                              type="button"
-                              onClick={() => onSelectCreation(item)}
-                              className="inline-flex items-center gap-1 text-[11px] font-medium text-[#6B7280] hover:text-[#111827]"
-                              aria-label={`Details for ${item.title}`}
-                            >
-                              <Info className="h-3 w-3" aria-hidden="true" />
-                              <span>Info</span>
-                            </button>
-                          </div>
-                        </div>
-                      </article>
-                    ))}
-                  </div>
+                  ))}
                 </div>
               </div>
             )}

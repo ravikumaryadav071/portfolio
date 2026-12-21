@@ -3,7 +3,7 @@
 > Multimedia Content Creator, AI-Assisted Music & Video Producer, and Software & AI Engineer based in Delhi, India.
 
 - Canonical URL: https://ravikumaryadav071.github.io/portfolio/
-- Resume PDF: https://ravikumaryadav071.github.io/portfolio/assets/aistudio/Ravi_Resume_CC__1__bb1efd74.pdf
+- Resume PDF: https://ravikumaryadav071.github.io/portfolio/assets/aistudio/Ravi_Resume_CC__1__786f0483.pdf
 - Email: ravikumaryadav071@gmail.com
 - LinkedIn: http://www.linkedin.com/in/ravi-kumar-853475b2
 - Location: Khanpur, Delhi, India
@@ -15,14 +15,14 @@ Creating spiritual content and learning artificial intelligence, mathematical mo
 ## Multimedia & Content Creation (23 Published Works)
 
 ### 1. Vaidik Nari Series (7 Instagram Reels — @djjssantulan)
-- **Highlighted — Reel 7** (Script editing for short format, visual generation, text animation, video editing, AI voiceover, background music composition via Suno AI and audio editing in Audacity): https://www.instagram.com/reel/De02A-mJxXr/
-- Reels 1–6 (Edited scripts into short formats, generated voiceovers, managed audio editing in Audacity, and composed/generated background music via Suno AI):
-  - Reel 1: https://www.instagram.com/djjssantulan/reel/DbqjDlsJfHd/
-  - Reel 2: https://www.instagram.com/djjssantulan/reel/DaQH5FopnQo/
-  - Reel 3: https://www.instagram.com/djjssantulan/reel/DZrv8B_JNjk/
-  - Reel 4: https://www.instagram.com/djjssantulan/reel/DY1QbrNp2NY/
-  - Reel 5: https://www.instagram.com/djjssantulan/reel/DYRN180JPWB/
-  - Reel 6: https://www.instagram.com/djjssantulan/reel/DXtGF-EiXgF/
+- **Highlighted — Reel 1** (Script editing for short format, visual generation, text animation, video editing, AI voiceover, background music composition via Suno AI and audio editing in Audacity): https://www.instagram.com/reel/De02A-mJxXr/
+- Reels 2–7 (Edited scripts into short formats, generated voiceovers, managed audio editing in Audacity, and composed/generated background music via Suno AI):
+  - Reel 2: https://www.instagram.com/djjssantulan/reel/DbqjDlsJfHd/
+  - Reel 3: https://www.instagram.com/djjssantulan/reel/DaQH5FopnQo/
+  - Reel 4: https://www.instagram.com/djjssantulan/reel/DZrv8B_JNjk/
+  - Reel 5: https://www.instagram.com/djjssantulan/reel/DY1QbrNp2NY/
+  - Reel 6: https://www.instagram.com/djjssantulan/reel/DYRN180JPWB/
+  - Reel 7: https://www.instagram.com/djjssantulan/reel/DXtGF-EiXgF/
 
 ### 2. Music Composition & Song Generation (3 YouTube Tracks)
 Written, composed, and generated original AI-assisted music and vocals:
